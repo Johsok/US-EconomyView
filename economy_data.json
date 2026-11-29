@@ -1905,19 +1905,19 @@
     },
     {
         "Date":"2016-12",
-        "CPI":242.64,
-        "PCE":99.07,
-        "M2":13240.6,
-        "Fed_Funds":0.54,
+        "CPI":null,
+        "PCE":null,
+        "M2":null,
+        "Fed_Funds":null,
         "US_10Y":2.45,
         "US_2Y":1.2,
         "Yield_Spread":1.25,
         "GDP":null,
-        "Ind_Prod":97.91,
-        "Unemployment":4.7,
-        "Non_Farm":145408.0,
+        "Ind_Prod":null,
+        "Unemployment":null,
+        "Non_Farm":null,
         "VIX":14.04,
-        "Sentiment":98.2
+        "Sentiment":null
     },
     {
         "Date":"2016-11",
