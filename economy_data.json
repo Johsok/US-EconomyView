@@ -26,8 +26,8 @@
         "Yield_Spread":0.19,
         "GDP":33056.2,
         "Ind_Prod":102.24,
-        "Unemployment":4.1,
-        "Non_Farm":159293.0,
+        "Unemployment":4.0,
+        "Non_Farm":159209.0,
         "VIX":21.96,
         "Sentiment":48.0
     },
@@ -59,7 +59,7 @@
         "GDP":33056.2,
         "Ind_Prod":102.68,
         "Unemployment":4.2,
-        "Non_Farm":159128.0,
+        "Non_Farm":159071.0,
         "VIX":16.34,
         "Sentiment":48.1
     },
